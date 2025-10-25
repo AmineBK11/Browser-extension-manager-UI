@@ -1,0 +1,171 @@
+:root {
+    --dark-blue: hsl(227, 75%, 14%); 
+    --top-grey: hsl(225, 23%, 24%);
+    --dark-icon: hsl(226, 11%, 37%);
+    --this-grey: hsl(225, 23%, 24%);
+    --toggle-color: hsl(3, 86%, 64%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark-blue);
+    padding: 100px;
+}
+
+
+.extension-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--top-grey);
+    padding: 15px 20px;
+    border-radius: 15px;
+}
+
+/*the extension color of the icon*/
+
+.extension-top .dark-light-mode {
+    background-color: var(--dark-icon);
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+/*Extension list*/
+.list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list .text-list h1 {
+    color: white;
+    font-size: 35px;
+}
+
+.list .buttons-active button {
+    width: 80px;
+    height: 40px;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--this-grey);
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    border: 1px solid rgb(101, 101, 101);
+}
+
+/*boxes*/
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.boxes .box {
+    background-color: var(--top-grey);
+    width: 370px;
+    height: 200px;
+    border-radius: 15px;
+    border: 1px solid rgb(101, 101, 101);
+    padding: 0 20px;
+}
+
+.boxes .box .top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.boxes .box .top img {
+    margin-bottom: 30px;
+}
+
+
+.boxes .box .top .text {
+    width: 70%;
+}
+
+.boxes .box .top .text h2 {
+    color: white;
+}
+
+.boxes .box .top .text p {
+    color: white;
+    font-size: 1rem;
+}
+
+.boxes .box .bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boxes .box .bottom button {
+    width: 80px;
+    height: 40px;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--this-grey);
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    border: 1px solid rgb(101, 101, 101);
+}
+
+.boxes .box .bottom label {
+    position: relative;
+    width: 60px;
+    height: 34px;
+}
+
+.boxes .box .bottom label input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.boxes .box .bottom label span {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.boxes .box .bottom label span::before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+.boxes .box .bottom label input:checked + span {
+  background-color: var(--toggle-color);
+}
+
+.boxes .box .bottom label input:checked + span::before {
+  transform: translateX(26px);
+}
+
+
